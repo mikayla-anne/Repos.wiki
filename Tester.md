@@ -1,0 +1,1 @@
+[SDManagerArcitecture](https://github.com/mikayla-anne/Repos/blob/master/tester/SDManagerArcitecture.pdf)
