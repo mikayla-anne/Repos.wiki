@@ -1,0 +1,1 @@
+[SDManagerArcitecture](tester/SDManagerArcitecture.pdf)
